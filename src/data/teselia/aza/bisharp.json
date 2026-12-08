@@ -5,11 +5,11 @@
   "initialMove": "🔔(Revisar si tiene Globo Helio)🔔",
   "tricks": [
     {
-      "detail": "◉ Globo Helio ➜ Trampa Rocas Frente Samurott, Gengar Otra vez, Quagsire frente Tyranitar, Bostezo Frente Serperior, Volcarona x4 Gigadrenaje + lanza llamas a Serperior; si Tyranitar entra antes de Samurott, la salud debe ser > 71%",
+      "detail": "◉ Bisharp Con Globo Helio ➜ Trampa Rocas Frente Samurott ➜ Quagsire ➜ frente Tyranitar, Quagsire Bostezo ➜ Frente Serperior, Volcarona x4 Gigadrando + lanzallamas a Serperior; si Tyranitar entra antes de Samurott, la salud debe ser > 71%",
       "variant": []
     },
     {
-      "detail": "◉ Sin Globo Helio ➜ Trampa Rocas y mantente en campo con Amortiguador",
+      "detail": "◉ Bisharp Sin Globo Helio ➜ Trampa Rocas y mantente en campo con Amortiguador",
       "variant": [
         {
           "detail": "◉ Samurott ➜ Quagsire Recuperacion y cuando salga Roserade, entra Volcarona x4",
